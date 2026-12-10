@@ -2,6 +2,7 @@ import { PhoneCall } from 'lucide-react'
 import { MessageCircleText } from 'lucide-react'
 import React from 'react'
 import './Head.css'
+import imgLogo from './assets/logo.svg'
 
 const Head = () => {
   return (
@@ -9,8 +10,8 @@ const Head = () => {
       <header>
         <div>
           <PhoneCall color="#00e3ff" />
-          <MessageCircleText color="#00e3ff" />
-          <h1></h1>
+          <MessageCircleText color="#a600ffff" />
+          <img src={imgLogo} alt="Logo" />
         </div>
       </header>
     </>
