@@ -8,8 +8,8 @@ const Head = () => {
     <>
       <header>
         <div>
-          <PhoneCall size={16} color="#00e3ff" />
-          <MessageCircleText size={16} color="#00e3ff" />
+          <PhoneCall color="#00e3ff" />
+          <MessageCircleText color="#00e3ff" />
         </div>
       </header>
     </>
