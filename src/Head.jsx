@@ -10,6 +10,9 @@ const Head = () => {
         <div>
           <PhoneCall color="#00e3ff" />
           <MessageCircleText color="#00e3ff" />
+          <div>
+            <h1></h1>
+          </div>
         </div>
       </header>
     </>
