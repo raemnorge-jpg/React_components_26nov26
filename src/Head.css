@@ -10,11 +10,10 @@ header {
   gap: 10px;
   margin-left: 10px;
   margin-top: 10px;
+  justify-content: space-between;
 }
 
 img {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
   width: 150px;
 }
+
