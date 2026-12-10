@@ -6,10 +6,12 @@ import './Head.css'
 const Head = () => {
   return (
     <>
+      <header>
         <div>
-            <PhoneCall size={16} color="#00e3ff" />
-            <MessageCircleText size={16} color="#00e3ff" />
+          <PhoneCall size={16} color="#00e3ff" />
+          <MessageCircleText size={16} color="#00e3ff" />
         </div>
+      </header>
     </>
   )
 }
