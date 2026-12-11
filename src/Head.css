@@ -1,15 +1,13 @@
-.div {
+header div {
   display: flex;
-  gap: 12px;
+  align-items: center;
+  gap: 20px;
   padding: 10px 20px;
 }
 
 header {
   display: flex;
-  background-color: rgb(255, 220, 19);
-  gap: 10px;
-  margin-left: 10px;
-  margin-top: 10px;
+  background-color: black;
   justify-content: space-between;
   align-items: center;
 }
