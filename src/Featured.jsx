@@ -1,10 +1,11 @@
 import React from 'react'
+import Bhv from './assets/bhv.jpeg'
+import flowery from './assets/flowery.png'
 
 const Featured = () => {
   return (
     <div>
-      <h1>Featured Image</h1>
-      
+      <img src={Bhv} alt="Bhv" />
     </div>
   )
 }
