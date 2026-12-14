@@ -11,7 +11,7 @@ const Head = () => {
           <PhoneCall color="#00e3ff" />
           <MessageCircleText color="#a600ffff" />
         </div>
-          <img src={imgLogo} alt="Logo" />
+          <img src={imgLogo} className="Logo" alt="Logo" />
         <div>
           <Search color="#0051ff" />
           <UserRound color="#ff8c00" />
